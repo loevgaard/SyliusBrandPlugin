@@ -19,7 +19,7 @@
         "symfony/form": "^6.4 || ^7.4",
         "symfony/http-foundation": "^6.4 || ^7.4",
         "symfony/options-resolver": "^6.4 || ^7.4",
-        "symfony/ux-autocomplete": "^2.31",
+        "symfony/ux-autocomplete": "^2.31 || ^3.9.1",
         "symfony/ux-live-component": "^2.31",
         "webmozart/assert": "^1.12"
     },
